@@ -1,0 +1,7 @@
+body{margin:0;background:#fff;font-family:Arial,sans-serif;display:flex;justify-content:center;align-items:center;height:100vh}
+.wrap{text-align:center}
+.logo{font-size:48px;font-weight:700;color:#1565d8}
+.sub{margin:18px 0;color:#666}
+.bar{width:220px;height:8px;background:#ddd;border-radius:5px;overflow:hidden;margin:auto}
+.fill{height:100%;width:100%;background:#1565d8;animation:load .8s linear}
+@keyframes load{from{width:0}to{width:100%}}
